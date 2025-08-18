@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Jeu de Conjugaison</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <div id="game">
+    <h1>Jeu de Conjugaison</h1>
+    <div id="niveau">Niveau 1</div>
+    <div id="verbe">Conjugue : <span id="question"></span></div>
+    <input type="text" id="reponse" placeholder="Ta réponse ici">
+    <button onclick="validerReponse()">Valider</button>
+    <div id="feedback"></div>
+    <div id="pieces">Pièces : 0</div>
+    <div id="controls">
+
+      <button onclick="reprendreJeu()">Reprendre</button>
+      <button onclick="rejouer()">Rejouer</button>
+    </div>
+  </div>
+  <script src="index.js"></script>
+</body>
+</html>
